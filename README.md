@@ -1,10 +1,10 @@
 <h1><img src="./assets/pascal.png" width="1440" alt="Antoine Contes, carnet de code. Les coefficients impairs du triangle de Pascal dessinent une fractale."></h1>
 
-Pourquoi laisser `return` en anglais quand le compilateur peut comprendre `retourne` ? Dans [Galois](https://github.com/TataneSan/galois), j’écris mes programmes en français. Le compilateur est en Rust et passe par LLVM pour produire un binaire natif.
+Pourquoi écrire `print` quand le compilateur comprend `afficher` ? Dans [Galois](https://github.com/TataneSan/galois), j’écris mes programmes en français. Le compilateur est en Rust et passe par LLVM pour produire un binaire natif.
 
 ```text
-fonction carré(x: décimal): décimal
-    retourne x * x
+fonction saluer(nom: texte)
+    afficher("Bonjour " + nom)
 fin
 ```
 
